@@ -5,3 +5,8 @@
 2. GRANT pg_monitor TO zbx_monitor; - Добавляем пользователя в группу **pg_monitor**
 
 https://git.zabbix.com/projects/ZBX/repos/zabbix/browse/templates/db/postgresql_agent2
+
+3. Проверка в centos что установлен плагин postgresql для zabbix
+yum list installed | grep zabbix
+4. Проверка на ubuntu dpkg -l | grep zabbix
+5. Поиск всех дополнений zabbix - apt-cache search zabbix
